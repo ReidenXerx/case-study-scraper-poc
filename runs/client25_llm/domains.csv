@@ -1,0 +1,26 @@
+domain,status,has_case_studies,n_case_study_companies,n_logo_companies,hubs,js_heavy,notes
+infinitecreatives.co,ok,True,0,8,https://www.infinitecreatives.co/work,False,
+halpern.co.uk,ok,True,18,3,https://halpern.co.uk/our-clients,True,low static text: page may be JS-rendered
+avalaraustin.com,blocked,,0,0,,False,HTTP 403; not in Common Crawl
+bloofusion.com,ok,True,5,0,https://bloofusion.com/case-studies,False,
+therightnote.online,no_case_studies,False,0,0,https://www.therightnote.online/projects,False,
+tmpb2b.com,ok,True,18,6,https://www.tmpb2b.com/en-gb/work,False,
+rascalstudio.com,no_case_studies,False,0,0,,True,homepage logos only: 2
+quintessentially.com,blocked,,0,0,,False,HTTP 403; Common Crawl was blocked too (35 non-200 captures)
+emilia.capital,ok,True,19,0,https://emilia.capital/investments/,False,hub https://emilia.capital/investment -> 404
+gauthierdesigners.com,ok,True,20,0,https://gauthierdesigners.com/en/projects,False,
+longevitypoint.com,no_case_studies,False,0,0,,True,
+mutualmortgage.com,no_case_studies,False,0,0,,False,homepage logos only: 1
+statetechmo.edu,no_case_studies,False,0,0,https://statetechmo.edu/alumni-success-stories/ https://statetechmo.edu/showcase/,True,low static text: page may be JS-rendered
+optimiseoperations.com,ok,True,4,3,,False,hub https://www.optimiseoperations.com/case-studies -> 404
+redconsultancy.com,ok,False,0,28,,False,homepage section only
+bigdecision.co.uk,ok,True,71,0,https://www.bigdecision.co.uk/our-work/,False,hub https://www.bigdecision.co.uk/slide-page/our-work/ redirects to homepage
+goldkeyevents.com,ok,False,0,5,,True,homepage section only
+kw2marketing.com,ok,True,18,0,https://kw2marketing.com/industries,False,
+kisacoresearch.com,no_case_studies,False,0,0,https://kisacoresearch.com/case-studies,False,
+trajectorycapital.com,ok,False,0,12,,True,homepage section only
+groupventuresinc.com,ok,False,0,10,https://groupventuresinc.com/clients/,False,
+stonewerxpromo.com,no_case_studies,False,0,0,,False,homepage logos only: 2
+libertymarketing.co.uk,ok,True,18,0,https://www.libertymarketing.co.uk/case-studies/,False,"RemoteProtocolError: Server disconnected without sending a response.; live site unavailable; using Common Crawl archive (253 pages, newest 2026-10-13)"
+capritaurventures.com,no_case_studies,False,0,0,,True,"HTTP 502; Common Crawl: 25 pages but no homepage capture; live site unavailable; using Common Crawl archive (25 pages, newest 2026-11-10)"
+ogonagency.com,no_case_studies,False,0,0,,True,

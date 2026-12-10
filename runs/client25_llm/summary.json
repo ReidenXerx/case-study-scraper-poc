@@ -1,0 +1,60 @@
+{
+  "domains": 25,
+  "statuses": {
+    "ok": 14,
+    "blocked": 2,
+    "no_case_studies": 9
+  },
+  "has_case_studies": 10,
+  "companies_found": 266,
+  "case_study_companies": 191,
+  "llm_calls": 17,
+  "llm_errors": 0,
+  "seconds": {
+    "scrape": 123.6,
+    "llm": 6.5
+  },
+  "http": {
+    "requests": 176,
+    "mb_downloaded": 12.0,
+    "errors": 3,
+    "by_kind": {
+      "homepage": 29,
+      "robots": 21,
+      "sitemap": 47,
+      "hub": 16,
+      "probe": 54,
+      "detail": 9
+    }
+  },
+  "browser_renders": {
+    "render_home": 5
+  },
+  "domains_rendered": 5,
+  "common_crawl": {
+    "cc_collinfo": 1,
+    "cc_index": 30,
+    "cc_warc": 2
+  },
+  "domains_from_archive": 2,
+  "avg_evidence_chars": 2131,
+  "llm": {
+    "mode": "realtime",
+    "model": "claude-haiku-5-5",
+    "usage": {
+      "input": 15757,
+      "output": 2823,
+      "cache_write": 0,
+      "cache_read": 28084
+    },
+    "cost_usd": 0.00327
+  },
+  "projection": {
+    "to_domains": 25000,
+    "llm_cost_usd": 3.27,
+    "estimated_llm_cost_usd_realtime": 3.56,
+    "estimated_llm_cost_usd_batch": 1.78,
+    "http_requests": 176000,
+    "gb_downloaded": 12.0
+  }
+}

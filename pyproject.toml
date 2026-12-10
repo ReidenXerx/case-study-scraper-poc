@@ -1,0 +1,21 @@
+[project]
+name = "casestudy-scraper"
+version = "0.1.0"
+description = "Low-cost case study discovery & client-name extraction for bulk domain lists"
+requires-python = ">=3.11"
+dependencies = [
+    "httpx[http2]>=0.27",
+    "selectolax>=1.0",
+    "anthropic>=0.70",
+    "playwright>=1.45",
+]
+
+[project.scripts]
+casestudy = "casestudy.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["casestudy"]
